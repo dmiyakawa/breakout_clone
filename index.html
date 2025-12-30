@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ブロック崩し</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #222;
+            font-family: Arial, sans-serif;
+        }
+        #gameContainer {
+            text-align: center;
+        }
+        canvas {
+            border: 2px solid #fff;
+            background-color: #000;
+            display: block;
+            margin: 20px auto;
+        }
+        #score {
+            color: #fff;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        #message {
+            color: #fff;
+            font-size: 18px;
+            margin-top: 10px;
+            min-height: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="score">スコア: 0</div>
+        <canvas id="gameCanvas" width="480" height="640"></canvas>
+        <div id="message">マウスまたは矢印キーで操作</div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
